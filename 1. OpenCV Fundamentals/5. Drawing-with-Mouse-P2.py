@@ -14,7 +14,7 @@ def draw_rectangle(event, x, y, flags, param):
         ix, iy = x, y # update location of mouse to global variables
     elif event == cv2.EVENT_MOUSEMOVE:
         if drawing == True:
-            cv2.rectangle(img, 
+            cv2.circle(img, 
                           (ix, iy), #the point we pressed the button is the start point 
                           (x, y), # the point mouse is currently located is end point
                           (0, 0, 255), 
